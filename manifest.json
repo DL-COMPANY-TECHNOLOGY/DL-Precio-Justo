@@ -1,0 +1,18 @@
+{
+  "name": "DL PRECIO JUSTO · Vende al precio que es",
+  "short_name": "PRECIO JUSTO",
+  "description": "Calcula el costo real de lo que vendes, el precio para ganar y cuántos vender al día para tu meta. Una app de DL COMPANY -TECHNOLOGY-.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf7f2",
+  "theme_color": "#ea580c",
+  "lang": "es-CO",
+  "categories": ["business", "finance", "productivity"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
