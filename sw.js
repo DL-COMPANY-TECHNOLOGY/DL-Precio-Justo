@@ -1,5 +1,5 @@
 // DL PRECIO JUSTO: funciona sin internet. Sube la versión al publicar cambios.
-const CACHE = "dl-precio-justo-v1.1-icono2";
+const CACHE = "dl-precio-justo-v1.1-descargar";
 const SHELL = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "apple-touch-icon.png", "dl-company.png", "legal.html"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
